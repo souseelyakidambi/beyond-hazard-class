@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Beyond the Hazard Class: code for measuring and predicting Medicaid dispensing loss after FDA drug recalls"
+type: software
+authors:
+  - family-names: Kidambi
+    given-names: Souseelya
+    orcid: "https://orcid.org/0009-0003-9788-8949"
+  - family-names: Atmakuri
+    given-names: Vasu
+    orcid: "https://orcid.org/0009-0007-5955-2466"
+repository-code: "https://github.com/souseelyakidambi/beyond-hazard-class"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - FDA drug recalls
+  - drug shortages
+  - Medicaid
+  - supply chain
+  - pharmaceutical supply chain
+  - machine learning
+preferred-citation:
+  type: conference-paper
+  title: "Beyond the Hazard Class: Measuring and Predicting Medicaid Dispensing Loss After FDA Drug Recalls"
+  authors:
+    - family-names: Kidambi
+      given-names: Souseelya
+      orcid: "https://orcid.org/0009-0003-9788-8949"
+    - family-names: Atmakuri
+      given-names: Vasu
+      orcid: "https://orcid.org/0009-0007-5955-2466"
+  collection-title: "Proceedings of the 2026 International Conference on Computational Science and Computational Intelligence (CSCI'26)"
+  publisher:
+    name: "Springer Nature"
+  year: 2026
